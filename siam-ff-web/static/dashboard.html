@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard — SIAM CODEX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="dot live"></span> <span>API LIVE</span>
+    <span class="brand-tag">SIAM CODEX</span>
+  </div>
+  <div class="right">
+    <span class="badge vip">VIP ACTIVE</span>
+    <button class="icon-btn" id="logoutBtn" title="Logout">⏻</button>
+  </div>
+</header>
+
+<main class="page">
+  <section class="card">
+    <div class="row-between">
+      <h2>ACCESS INFO</h2>
+      <button class="btn btn-ghost" id="logoutBtn2">LOGOUT</button>
+    </div>
+
+    <div class="grid-2 mt">
+      <div class="stat">
+        <div class="label">YOUR KEY</div>
+        <div class="value mono" id="keyVal">—</div>
+      </div>
+      <div class="stat">
+        <div class="label">YOUR LIMIT</div>
+        <div class="value" id="limitVal">—</div>
+      </div>
+      <div class="stat">
+        <div class="label">EXPIRY</div>
+        <div class="value" id="expiryVal">—</div>
+      </div>
+      <div class="stat">
+        <div class="label">DAILY</div>
+        <div class="value" id="dailyVal">—</div>
+      </div>
+    </div>
+
+    <div class="bars mt">
+      <div class="bar-row">
+        <span>Total</span>
+        <div class="bar"><div class="fill" id="barTotal"></div></div>
+        <span class="mono small" id="barTotalTxt">0/0</span>
+      </div>
+      <div class="bar-row">
+        <span>Daily</span>
+        <div class="bar"><div class="fill" id="barDaily"></div></div>
+        <span class="mono small" id="barDailyTxt">0/0</span>
+      </div>
+    </div>
+
+    <div class="row-between mt">
+      <a class="btn btn-ghost" href="https://t.me/SIAM_CODEXX" target="_blank" rel="noopener">
+        OWNER DM FOR GROW LIMIT
+      </a>
+      <span class="mono small" id="remainTxt">Remain Total: — • Remain Daily: —</span>
+    </div>
+  </section>
+
+  <section class="card send-card">
+    <h2>SEND LIKE</h2>
+    <div class="send-row mt">
+      <input class="input grow" id="uidInput" placeholder="Free Fire UID (6–12 digits)" inputmode="numeric" autocomplete="off">
+      <button class="btn btn-green big" id="sendBtn">SEND 220 LIKES</button>
+    </div>
+    <div class="err" id="sendErr"></div>
+    <div class="ok" id="sendOk"></div>
+  </section>
+
+  <section class="card">
+    <div class="row-between">
+      <h2>LIKE HISTORY</h2>
+      <button class="btn btn-ghost" id="refreshHist">REFRESH</button>
+    </div>
+    <div class="table-wrap mt">
+      <table class="hist">
+        <thead><tr><th>UID</th><th>Time</th><th>Status</th></tr></thead>
+        <tbody id="histBody">
+          <tr><td colspan="3" class="muted">No history yet</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="footer">
+    Powered By <b>SIAM CODEX</b> © 2026
+  </footer>
+</main>
+
+<script src="/static/dashboard.js"></script>
+</body>
+</html>
