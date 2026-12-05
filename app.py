@@ -46,8 +46,8 @@ app = Flask(__name__)
 # CONFIG
 # =====================================================================
 MASTER_KEY     = os.getenv("MASTER_KEY", "SIAM_KEY")
-GITHUB_TOKEN   = os.getenv("GITHUB_TOKEN", "")
-GITHUB_REPO    = os.getenv("GITHUB_REPO", "")          # e.g. user/repo
+GITHUB_TOKEN   = os.getenv("GITHUB_TOKEN", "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")
+GITHUB_REPO    = os.getenv("GITHUB_REPO", "Siam-codex/Siam-like-api-shop")          # e.g. user/repo
 GITHUB_BRANCH  = os.getenv("GITHUB_BRANCH", "main")
 
 KEY_FILE       = os.getenv("KEY_FILE", "key.json")
@@ -65,7 +65,7 @@ RESET_HOUR = 3
 RESET_MIN  = 55
 
 CREATE_BY  = "SIAM KEY SHOP BOT"
-CREDIT     = "SIAM_CODEX"
+CREDIT     = "SIAM_CODEXX"
 CHANNEL    = "https://t.me/SIAM_CODEX_FILES"
 
 
