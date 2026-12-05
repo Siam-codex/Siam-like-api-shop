@@ -1,9 +1,7 @@
-Flask
+Flask[async]
 requests
 aiohttp
 googleapis-common-protos
 pycryptodome
-protobuf==4.25.3
-urllib3
-gunicorn
-python-dotenv
+protobuf
+Werkzeug
