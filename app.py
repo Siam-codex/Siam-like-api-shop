@@ -19,7 +19,7 @@ import os
 app = Flask(__name__)
 
 # 🔢 Like limit tracking
-daily_limit = 9999
+daily_limit = 99999
 used_count = 0
 
 # 🔑 API key (use ?key=@ARAFAT_FLEX)
